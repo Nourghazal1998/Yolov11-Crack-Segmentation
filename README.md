@@ -26,7 +26,3 @@ Fine-tuned weights are not included. Train using the notebook above.
 pip install ultralytics
 python predict.py --model path/to/best.pt --source path/to/images
 ```
-
-## Related
-
-This segmentation model is used as the detection backbone in [crack-width-poc](https://github.com/Nourghazal1998/crack-width-poc) — an end-to-end crack width measurement system validated against manual ground truth (7.7% mean error).
